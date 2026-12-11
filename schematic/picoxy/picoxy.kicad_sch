@@ -2380,9 +2380,27 @@
 		(at 205.74 66.04)
 		(uuid "69ff5121-abb3-4406-9d20-efacbd695095")
 	)
-	(no_connect
-		(at 251.46 76.2)
-		(uuid "6cb5a407-e19b-4a28-9cd8-163c7ffca335")
+	(global_label "AUDIO_PWM"
+		(shape output)
+		(at 251.46 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11a01e67-4f09-56cc-b6da-ca60456314e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(no_connect
 		(at 205.74 71.12)
@@ -5128,7 +5146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8-16_W7.62mm_Socket"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
 			(at 154.94 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6030,7 +6048,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8-16_W7.62mm_Socket"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
 			(at 154.94 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6130,7 +6148,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8-16_W7.62mm_Socket"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
 			(at 33.02 127 0)
 			(hide yes)
 			(show_name no)
@@ -8637,6 +8655,48 @@
 				(path "/53f578be-a131-4761-be9a-c3450fcbce48"
 					(reference "R13")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 129.54)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f0b51160-7ff2-5ffe-be74-ea5fc2828211")
+		(property "Sheetname" "Audio"
+			(at 165.1 128.8284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 165.1 142.82459999999998 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "picoxy"
+				(path "/53f578be-a131-4761-be9a-c3450fcbce48"
+					(page "2")
 				)
 			)
 		)
